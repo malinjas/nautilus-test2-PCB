@@ -1,0 +1,11 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "d286e6f6-bcd5-4226-a82c-8ecc854c9971")
+	(paper "A4")
+	(title_block
+		(title "NAUTILUS Project Template Board")
+	)
+	(lib_symbols)
+)

@@ -1,0 +1,379 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "e08d3e09-d805-4650-baae-a4ad395cf0c7")
+	(paper "A4")
+	(title_block
+		(title "NAUTILUS Project Template Board")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 12.7 12.7)
+		(end 54.61 54.61)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 63a8c9ed-53cf-423d-977f-e7ab3b732c70)
+	)
+	(text_box "Note for Library:\nThis project uses Nautilus DZ, a Fork of dz_lib made by Federico Vivaldi (change name)"
+		(exclude_from_sim no)
+		(at 13.97 13.97 0)
+		(size 39.37 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type dash_dot_dot)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "3a29db21-0a63-4a6d-b4d2-d523228b9d8a")
+	)
+	(text_box "Manual Install\n(Click)\n"
+		(exclude_from_sim no)
+		(at 34.29 27.94 0)
+		(size 19.05 6.35)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type dash_dot_dot)
+		)
+		(fill
+			(type color)
+			(color 111 246 255 0.2)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "7287e21c-8d3e-4b02-acaf-107a10d26252")
+	)
+	(text_box "Install Script\n(Click)"
+		(exclude_from_sim no)
+		(at 13.97 27.94 0)
+		(size 19.05 6.35)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type dash_dot_dot)
+		)
+		(fill
+			(type color)
+			(color 100 255 121 0.2)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "aed16f81-9a6c-49b3-a71e-6615e1946047")
+	)
+	(no_connect
+		(at 116.84 78.74)
+		(uuid "3874b03d-a5e9-4b4c-a087-2e7810a49922")
+	)
+	(no_connect
+		(at 116.84 81.28)
+		(uuid "97ba1f84-7474-4e1e-b745-048b8366ff40")
+	)
+	(no_connect
+		(at 116.84 83.82)
+		(uuid "b50ac9b3-3887-4790-b420-3ea39b6f56b9")
+	)
+	(no_connect
+		(at 116.84 76.2)
+		(uuid "bb156f10-636d-4f69-b793-a658dcb14c5d")
+	)
+	(bus
+		(pts
+			(xy 165.1 57.15) (xy 177.8 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b52d355-0c01-48c0-8c38-d33b43a6d295")
+	)
+	(bus
+		(pts
+			(xy 114.3 78.74) (xy 116.84 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59382305-fc49-4ed9-a306-c682047e3129")
+	)
+	(bus
+		(pts
+			(xy 114.3 57.15) (xy 127 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "715914cd-c2ae-4fe8-a120-5bd6ad10818a")
+	)
+	(bus
+		(pts
+			(xy 114.3 81.28) (xy 116.84 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d14a846-1d45-4615-933a-8c3d72f59524")
+	)
+	(bus
+		(pts
+			(xy 114.3 76.2) (xy 116.84 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "994c7899-e079-489a-9e97-ad6636fd3dd2")
+	)
+	(bus
+		(pts
+			(xy 114.3 83.82) (xy 116.84 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b92e4336-4016-46d4-869d-69f930fa573c")
+	)
+	(sheet
+		(at 76.2 25.4)
+		(size 38.1 127)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "6c1587ca-4466-4912-a6c6-0394edd5f9c1")
+		(property "Sheetname" "Microcontroller"
+			(at 76.2 24.6884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 76.2 152.9846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CAN{Rx,Tx}" bidirectional
+			(at 114.3 57.15 0)
+			(uuid "7bffb39d-cf81-4323-9261-b53476471369")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C1{SDA,SCL}" bidirectional
+			(at 114.3 76.2 0)
+			(uuid "f2e34669-ea1e-4e34-9c24-2dec893affea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART2{Rx,Tx}" bidirectional
+			(at 114.3 83.82 0)
+			(uuid "d6bab1d3-fd04-4efb-b16d-53f34441665f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C2{SDA,SCL}" bidirectional
+			(at 114.3 78.74 0)
+			(uuid "cb7e7fcf-fc7f-4209-98c6-dfbd89e49ed4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART1{Rx,Tx}" bidirectional
+			(at 114.3 81.28 0)
+			(uuid "3111a7c4-20e4-4b67-8727-b746104404c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "nautilus-project-template-PCB"
+				(path "/e08d3e09-d805-4650-baae-a4ad395cf0c7"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 177.8 50.8)
+		(size 38.1 101.6)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "978df539-a4e1-4acd-a01d-e40eea2e6ccb")
+		(property "Sheetname" "Backplane connector, mounting"
+			(at 177.8 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "stack_format.kicad_sch"
+			(at 177.8 152.9846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{CANH,CANL}" bidirectional
+			(at 177.8 57.15 180)
+			(uuid "47a2c138-d855-4f2b-a523-9eb005579d56")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "nautilus-project-template-PCB"
+				(path "/e08d3e09-d805-4650-baae-a4ad395cf0c7"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 127 50.8)
+		(size 38.1 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "e8051718-b319-4171-98e1-b99d03d15ff9")
+		(property "Sheetname" "CAN Transceiver"
+			(at 127 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "can.kicad_sch"
+			(at 127 64.0846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{CANH, CANL}" bidirectional
+			(at 165.1 57.15 0)
+			(uuid "744f9fca-dff6-4b41-9f15-9f320e98bb51")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN{Rx,Tx}" bidirectional
+			(at 127 57.15 180)
+			(uuid "0d395991-283e-4077-ba28-9cd6c43080d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "nautilus-project-template-PCB"
+				(path "/e08d3e09-d805-4650-baae-a4ad395cf0c7"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
